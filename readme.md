@@ -1,3 +1,5 @@
+> *On March 19, 2026, Chuck Norris passed away at the age of 86. This little project was built out of admiration for the legend he was: the jokes, the memes, the myth. Rest in peace, Chuck.*
+
 # Dial a Norris
 
 Dial a Norris is a dial-a-joke kind of service that plays a different Chuck Norris fact every day.
